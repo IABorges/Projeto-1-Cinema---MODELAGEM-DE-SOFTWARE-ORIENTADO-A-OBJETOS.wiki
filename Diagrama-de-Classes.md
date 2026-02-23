@@ -680,8 +680,6 @@
     </td>
   </tr>
 </table>
-## UC_08 - Cadastrar Filmes
-
 <table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
   <tr>
     <th style="width: 200px; text-align: left;">Identificação</th>
