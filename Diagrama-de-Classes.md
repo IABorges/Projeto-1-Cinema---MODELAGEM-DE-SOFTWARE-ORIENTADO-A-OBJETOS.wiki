@@ -306,3 +306,377 @@
     </td>
   </tr>
 </table>
+
+# Casos de Uso — Administrador
+
+---
+
+## UC_05 - Gerenciar Salas
+
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+  <tr>
+    <th style="width: 200px; text-align: left;">Identificação</th>
+    <td>UC_05</td>
+  </tr>
+  <tr>
+    <th style="text-align: left;">Descrição Breve</th>
+    <td>Permite ao administrador visualizar, adicionar, editar e remover salas de um cinema da rede.</td>
+  </tr>
+  <tr>
+    <th style="text-align: left;">Ator</th>
+    <td>Administrador</td>
+  </tr>
+  <tr>
+    <th style="text-align: left; vertical-align: top;">Fluxo Principal</th>
+    <td>
+      <ul>
+        <li>Administrador seleciona a opção "Gerenciar Salas"</li>
+        <li>Sistema exibe lista de cinemas disponíveis</li>
+        <li>Administrador seleciona um cinema</li>
+        <li>Sistema exibe lista de salas do cinema selecionado</li>
+        <li>Administrador escolhe uma ação:
+          <ul>
+            <li>Adicionar sala [FS004]</li>
+            <li>Remover sala [FS005]</li>
+            <li>Editar sala [FS006]</li>
+          </ul>
+        </li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+### FS004 — Adicionar Sala
+
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+  <tr>
+    <th style="width: 200px; text-align: left;">Identificação</th>
+    <td>FS004</td>
+  </tr>
+  <tr>
+    <th style="text-align: left;">Descrição Breve</th>
+    <td>Administrador cadastra uma nova sala em um cinema.</td>
+  </tr>
+  <tr>
+    <th style="text-align: left; vertical-align: top;">Fluxo Principal</th>
+    <td>
+      <ul>
+        <li>Sistema verifica se é possível cadastrar novas salas no cinema selecionado</li>
+        <li>Caso seja possível, administrador preenche o nome da sala e uma breve descrição para identificação</li>
+        <li>Sistema salva os dados da nova sala</li>
+        <li>Sistema inicia o gerenciamento de assentos [FS007]</li>
+        <li>Caso não seja possível, sistema exibe mensagem de erro e retorna para o gerenciamento de salas [UC_05]</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+### FS005 — Remover Sala
+
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+  <tr>
+    <th style="width: 200px; text-align: left;">Identificação</th>
+    <td>FS005</td>
+  </tr>
+  <tr>
+    <th style="text-align: left;">Descrição Breve</th>
+    <td>Administrador remove uma sala e todos os seus registros do sistema.</td>
+  </tr>
+  <tr>
+    <th style="text-align: left; vertical-align: top;">Fluxo Principal</th>
+    <td>
+      <ul>
+        <li>Sistema exibe a mensagem: "Remover a sala fará com que todas as informações existentes sejam apagadas. Tem certeza?" com as opções "Continuar" e "Cancelar"</li>
+        <li>Caso o administrador clique em "Continuar", o sistema remove todos os registros daquela sala (assentos, sessões e histórico) e apaga a sala do banco de dados</li>
+        <li>Caso o administrador clique em "Cancelar", a remoção não é iniciada</li>
+        <li>Sistema retorna para o gerenciamento de salas [UC_05]</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+### FS006 — Editar Sala
+
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+  <tr>
+    <th style="width: 200px; text-align: left;">Identificação</th>
+    <td>FS006</td>
+  </tr>
+  <tr>
+    <th style="text-align: left;">Descrição Breve</th>
+    <td>Administrador edita as informações de uma sala existente.</td>
+  </tr>
+  <tr>
+    <th style="text-align: left; vertical-align: top;">Fluxo Principal</th>
+    <td>
+      <ul>
+        <li>Sistema exibe os dados atuais da sala (nome e descrição)</li>
+        <li>Administrador altera o nome da sala e/ou a descrição</li>
+        <li>Sistema salva as alterações</li>
+        <li>Sistema inicia o gerenciamento de assentos [FS007]</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+### FS007 — Gerenciar Assentos
+
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+  <tr>
+    <th style="width: 200px; text-align: left;">Identificação</th>
+    <td>FS007</td>
+  </tr>
+  <tr>
+    <th style="text-align: left;">Descrição Breve</th>
+    <td>Administrador gerencia os assentos de uma sala específica.</td>
+  </tr>
+  <tr>
+    <th style="text-align: left; vertical-align: top;">Fluxo Principal</th>
+    <td>
+      <ul>
+        <li>Sistema exibe o mapa de assentos da sala</li>
+        <li>Administrador escolhe uma ação:
+          <ul>
+            <li>Adicionar assentos [FS008]</li>
+            <li>Editar assentos [FS009]</li>
+            <li>Remover assentos [FS010]</li>
+          </ul>
+        </li>
+        <li>Administrador pode retornar para o gerenciamento de salas [UC_05]</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+### FS008 — Adicionar Assento
+
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+  <tr>
+    <th style="width: 200px; text-align: left;">Identificação</th>
+    <td>FS008</td>
+  </tr>
+  <tr>
+    <th style="text-align: left;">Descrição Breve</th>
+    <td>Administrador adiciona um ou mais assentos em uma sala de cinema.</td>
+  </tr>
+  <tr>
+    <th style="text-align: left; vertical-align: top;">Fluxo Principal</th>
+    <td>
+      <ul>
+        <li>Administrador define a quantidade de assentos a serem adicionados, respeitando a capacidade máxima da sala</li>
+        <li>Administrador marca quais assentos serão considerados assentos privilegiados</li>
+        <li>Sistema adiciona os assentos ao mapa da sala, notifica o cinema e atualiza o banco de dados</li>
+        <li>Sistema retorna para o gerenciamento de assentos [FS007]</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+### FS009 — Editar Assento
+
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+  <tr>
+    <th style="width: 200px; text-align: left;">Identificação</th>
+    <td>FS009</td>
+  </tr>
+  <tr>
+    <th style="text-align: left;">Descrição Breve</th>
+    <td>Administrador edita um ou mais assentos em uma sala de cinema.</td>
+  </tr>
+  <tr>
+    <th style="text-align: left; vertical-align: top;">Fluxo Principal</th>
+    <td>
+      <ul>
+        <li>Administrador seleciona um ou mais assentos no mapa da sala</li>
+        <li>Administrador marca ou desmarca os assentos selecionados como privilegiados</li>
+        <li>Administrador altera a numeração/identificação dos assentos, se necessário</li>
+        <li>Sistema notifica o cinema e atualiza o mapa de assentos no banco de dados</li>
+        <li>Sistema retorna para o gerenciamento de assentos [FS007]</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+### FS010 — Remover Assento
+
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+  <tr>
+    <th style="width: 200px; text-align: left;">Identificação</th>
+    <td>FS010</td>
+  </tr>
+  <tr>
+    <th style="text-align: left;">Descrição Breve</th>
+    <td>Administrador remove um ou mais assentos de uma sala de cinema.</td>
+  </tr>
+  <tr>
+    <th style="text-align: left; vertical-align: top;">Fluxo Principal</th>
+    <td>
+      <ul>
+        <li>Administrador seleciona um ou mais assentos no mapa da sala</li>
+        <li>Sistema exibe a mensagem: "Tem certeza que deseja remover os seguintes assentos?" com as opções "Continuar" e "Cancelar"</li>
+        <li>Caso o administrador clique em "Continuar", o sistema remove os assentos selecionados do mapa da sala, notifica o cinema e atualiza o banco de dados</li>
+        <li>Caso o administrador clique em "Cancelar", a remoção não é iniciada</li>
+        <li>Sistema retorna para o gerenciamento de assentos [FS007]</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+## UC_06 - Gerenciar Sessão
+
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+  <tr>
+    <th style="width: 200px; text-align: left;">Identificação</th>
+    <td>UC_06</td>
+  </tr>
+  <tr>
+    <th style="text-align: left;">Descrição Breve</th>
+    <td>Permite ao administrador cadastrar, visualizar, editar e remover sessões de filmes nas salas de cinema.</td>
+  </tr>
+  <tr>
+    <th style="text-align: left;">Ator</th>
+    <td>Administrador</td>
+  </tr>
+  <tr>
+    <th style="text-align: left; vertical-align: top;">Fluxo Principal</th>
+    <td>
+      <ul>
+        <li>Administrador seleciona a opção "Gerenciar Sessões"</li>
+        <li>Sistema exibe lista de cinemas disponíveis</li>
+        <li>Administrador seleciona um cinema</li>
+        <li>Sistema exibe lista de salas do cinema selecionado</li>
+        <li>Administrador seleciona uma sala</li>
+        <li>Sistema exibe as sessões cadastradas para a sala</li>
+        <li>Administrador escolhe uma ação:
+          <ul>
+            <li>Adicionar sessão [FS011]</li>
+            <li>Editar sessão [FS012]</li>
+            <li>Remover sessão [FS013]</li>
+          </ul>
+        </li>
+        <li>Sistema confirma a operação realizada e atualiza a lista de sessões</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+### FS011 — Adicionar Sessão
+
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+  <tr>
+    <th style="width: 200px; text-align: left;">Identificação</th>
+    <td>FS011</td>
+  </tr>
+  <tr>
+    <th style="text-align: left;">Descrição Breve</th>
+    <td>Permite ao administrador criar uma nova sessão para uma sala.</td>
+  </tr>
+  <tr>
+    <th style="text-align: left; vertical-align: top;">Fluxo Principal</th>
+    <td>
+      <ul>
+        <li>Sistema exibe lista de filmes disponíveis no acervo</li>
+        <li>Administrador seleciona um filme</li>
+        <li>Sistema solicita informações da sessão (data, horário, tipo de áudio e legendas)</li>
+        <li>Administrador insere os dados</li>
+        <li>Sistema valida se não há conflito de horário na sala</li>
+        <li>Sistema valida se o horário está dentro do funcionamento do cinema</li>
+        <li>Caso haja conflito, sistema exibe mensagem de erro e solicita nova data/horário</li>
+        <li>Sistema salva a nova sessão</li>
+        <li>Sistema retorna ao gerenciamento de sessões [UC_06]</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+### FS012 — Editar Sessão
+
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+  <tr>
+    <th style="width: 200px; text-align: left;">Identificação</th>
+    <td>FS012</td>
+  </tr>
+  <tr>
+    <th style="text-align: left;">Descrição Breve</th>
+    <td>Administrador edita as informações de uma sessão existente.</td>
+  </tr>
+  <tr>
+    <th style="text-align: left; vertical-align: top;">Fluxo Principal</th>
+    <td>
+      <ul>
+        <li>Administrador seleciona uma sessão existente</li>
+        <li>Administrador seleciona "Editar Sessão"</li>
+        <li>Sistema exibe os dados atuais da sessão (filme, data, horário, sala, tipo de áudio e legendas)</li>
+        <li>Administrador modifica as informações desejadas</li>
+        <li>Sistema valida se as alterações não geram conflito de horário na sala</li>
+        <li>Caso haja conflito, sistema exibe mensagem de erro e solicita nova data/horário</li>
+        <li>Sistema atualiza os dados da sessão</li>
+        <li>Sistema retorna ao gerenciamento de sessões [UC_06]</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+### FS013 — Remover Sessão
+
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+  <tr>
+    <th style="width: 200px; text-align: left;">Identificação</th>
+    <td>FS013</td>
+  </tr>
+  <tr>
+    <th style="text-align: left;">Descrição Breve</th>
+    <td>Administrador remove uma sessão do sistema.</td>
+  </tr>
+  <tr>
+    <th style="text-align: left; vertical-align: top;">Fluxo Principal</th>
+    <td>
+      <ul>
+        <li>Administrador seleciona uma sessão existente</li>
+        <li>Administrador seleciona "Remover Sessão"</li>
+        <li>Sistema verifica se a sessão possui ingressos vendidos</li>
+        <li>Caso existam ingressos vendidos, sistema exibe aviso informando que os clientes afetados serão notificados</li>
+        <li>Sistema solicita confirmação da exclusão com as opções "Confirmar" e "Cancelar"</li>
+        <li>Caso o administrador confirme, sistema remove a sessão, notifica os clientes com ingressos adquiridos e realiza o estorno dos pagamentos, se aplicável</li>
+        <li>Caso o administrador cancele, a remoção não é iniciada</li>
+        <li>Sistema retorna ao gerenciamento de sessões [UC_06]</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+## UC_07 - Cadastrar Filmes
+
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+  <tr>
+    <th style="width: 200px; text-align: left;">Identificação</th>
+    <td>UC_07</td>
+  </tr>
+  <tr>
+    <th style="text-align: left;">Descrição Breve</th>
+    <td>Permite ao administrador importar filmes homologados pela ANCINE e adicioná-los ao acervo do cinema.</td>
+  </tr>
+  <tr>
+    <th style="text-align: left;">Ator</th>
+    <td>Administrador</td>
+  </tr>
+  <tr>
+    <th style="text-align: left; vertical-align: top;">Fluxo Principal</th>
+    <td>
+      <ul>
+        <li>Administrador seleciona a opção "Cadastrar Filmes"</li>
+        <li>Sistema se conecta com a ANCINE</li>
+        <li>Sistema obtém a lista homologada de filmes disponíveis</li>
+        <li>Caso a conexão falhe, sistema exibe mensagem de erro e encerra o fluxo</li>
+        <li>Administrador seleciona um ou mais filmes para cadastro no cinema</li>
+        <li>Sistema valida se os filmes selecionados já estão cadastrados no acervo</li>
+        <li>Sistema cadastra os filmes novos e os adiciona ao acervo do cinema</li>
+        <li>Sistema exibe confirmação dos filmes cadastrados com sucesso</li>
+      </ul>
+    </td>
+  </tr>
+</table>
