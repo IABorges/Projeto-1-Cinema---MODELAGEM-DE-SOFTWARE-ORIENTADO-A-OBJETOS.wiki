@@ -680,3 +680,31 @@
     </td>
   </tr>
 </table>
+## UC_08 - Cadastrar Filmes
+
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+  <tr>
+    <th style="width: 200px; text-align: left;">Identificação</th>
+    <td>UC_08</td>
+  </tr>
+  <tr>
+    <th style="text-align: left;">Descrição Breve</th>
+    <td>Permite ao administrador importar filmes homologados pela ANCINE e adicioná-los ao acervo do cinema.</td>
+  </tr>
+  <tr>
+    <th style="text-align: left;">Ator</th>
+    <td>Administrador</td>
+  </tr>
+  <tr>
+    <th style="text-align: left; vertical-align: top;">Fluxo Principal</th>
+    <td>
+      <ul>
+        <li>Administrador seleciona a opção "Cadastrar Filmes"</li>
+        <li>Sistema se conecta com a ANCINE</li>
+        <li>Sistema obtém a lista homologada de filmes disponíveis</li>
+        <li>Administrador seleciona um ou mais filmes para cadastro no cinema</li>
+        <li>Sistema cadastra os filmes selecionados e os adiciona ao acervo do cinema</li>
+      </ul>
+    </td>
+  </tr>
+</table>
