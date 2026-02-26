@@ -33,11 +33,11 @@ Welcome to the Projeto-1-Cinema---MODELAGEM-DE-SOFTWARE-ORIENTADO-A-OBJETOS wiki
         <li>Cliente seleciona assento(s) desejado(s) [FS001] [FS002]</li>
         <li>Sistema reserva temporariamente o(s) assento(s) (timer de 5 minutos inicia)</li>
         <li>Cliente informa tipo de ingresso (Inteira ou Meia-entrada) [FS003]</li>
-        <li>Sistema calcula valor total</li>
+        <li>Sistema calcula valor total [FS004]</li>
         <li>Cliente confirma compra</li>
         <li>Sistema solicita dados de pagamento</li>
         <li>Sistema envia dados para ator Pagamento</li>
-        <li>Pagamento processa transação</li>
+        <li>Pagamento processa transação [FS005]</li>
         <li>Sistema confirma pagamento</li>
         <li>Sistema finaliza reserva do(s) assento(s)</li>
       </ul>
@@ -111,6 +111,59 @@ Welcome to the Projeto-1-Cinema---MODELAGEM-DE-SOFTWARE-ORIENTADO-A-OBJETOS wiki
         <li>Sistema solicita CPF do cliente</li>
         <li>Se validado com sucesso, sistema aplica desconto de 50%</li>
         <li>Se não validado, sistema mantém valor de inteira</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+### FS004 — Sistema calcula valor total
+
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+  <tr>
+    <th style="width: 200px; text-align: left;">Identificação</th>
+    <td>FS004</td>
+  </tr>
+  <tr>
+    <th style="text-align: left;">Descrição Breve</th>
+    <td>Sistema calcula valor total dos ingressos, aplicando descontos e benefício de ingresso gratuito do programa de fidelidade</td>
+  </tr>
+  <tr>
+    <th style="text-align: left; vertical-align: top;">Fluxo Principal</th>
+    <td>
+      <ul>
+        <li>Sistema recupera o valor base dos ingressos conforme a sessão selecionada</li>
+        <li>Sistema aplica desconto de meia-entrada nos ingressos validados em [FS003]</li>
+        <li>Sistema verifica se cliente possui fidelidade ativa com benefício de ingresso gratuito disponível no mês de aniversário [UC_02 FS001]</li>
+        <li>Caso possua o benefício, sistema subtrai o valor de 1 ingresso do total</li>
+        <li>Sistema soma os valores de todos os ingressos após aplicação dos descontos</li>
+        <li>Sistema exibe o valor total ao cliente</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+### FS005 — Pagamento processa transação
+
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+  <tr>
+    <th style="width: 200px; text-align: left;">Identificação</th>
+    <td>FS005</td>
+  </tr>
+  <tr>
+    <th style="text-align: left;">Descrição Breve</th>
+    <td>Ator Pagamento processa a transação financeira do pedido, com tratamento de recusa e nova tentativa</td>
+  </tr>
+  <tr>
+    <th style="text-align: left; vertical-align: top;">Fluxo Principal</th>
+    <td>
+      <ul>
+        <li>Sistema envia dados do pedido e valor total ao ator Pagamento</li>
+        <li>Pagamento valida os dados do meio de pagamento informado pelo cliente</li>
+        <li>Se pagamento aprovado, Pagamento retorna confirmação ao sistema</li>
+        <li>Se pagamento recusado, Pagamento retorna motivo da recusa ao sistema</li>
+        <li>Sistema notifica o cliente sobre a recusa e oferece as opções: tentar novamente ou escolher outro meio de pagamento</li>
+        <li>Caso o cliente tente novamente, sistema reapresenta o formulário de pagamento mantendo a reserva ativa, desde que o timer de [FS002] não tenha expirado</li>
+        <li>Caso o timer expire durante as tentativas, a reserva é cancelada conforme [FS002] e o fluxo de compra é encerrado</li>
       </ul>
     </td>
   </tr>
