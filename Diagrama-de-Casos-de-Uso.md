@@ -766,4 +766,6 @@ Welcome to the Projeto-1-Cinema---MODELAGEM-DE-SOFTWARE-ORIENTADO-A-OBJETOS wiki
     </td>
   </tr>
 </table>
+--
+# OI
 <table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;"> <tr> <th style="width: 200px; text-align: left;">Identificação</th> <td>UC_09</td> </tr> <tr> <th style="text-align: left;">Descrição Breve</th> <td>Permite que o sistema gere relatórios de vendas, renda e ingressos de meia-entrada, consolidados por diferentes critérios, e os envie automaticamente para a ANCINE.</td> </tr> <tr> <th style="text-align: left;">Ator</th> <td>ANCINE</td> </tr> <tr> <th style="text-align: left; vertical-align: top;">Fluxo Principal</th> <td> <ul> <li>Sistema aguarda finalizar sessão</li> <li>Sistema busca os dados de vendas e reservas</li> <li>Sistema calcula a quantidade de ingressos vendidos por sessão</li> <li>Sistema calcula a renda obtida por sessão</li> <li>Sistema calcula a quantidade de ingressos de meia-entrada por categoria (estudantes, maiores de 65 anos, professores)</li> <li>Sistema gera o relatório consolidado</li> <li>Sistema envia automaticamente o relatório para a ANCINE</li> </ul> </td> </tr> </table>
