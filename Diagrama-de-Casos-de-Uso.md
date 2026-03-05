@@ -309,8 +309,7 @@ Welcome to the Projeto-1-Cinema---MODELAGEM-DE-SOFTWARE-ORIENTADO-A-OBJETOS wiki
 </table>
 
 ---
-
-## UC_04 - Comprar Fidelidade
+# UC_04 - Comprar Fidelidade
 
 <table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
   <tr>
@@ -319,30 +318,33 @@ Welcome to the Projeto-1-Cinema---MODELAGEM-DE-SOFTWARE-ORIENTADO-A-OBJETOS wiki
   </tr>
   <tr>
     <th style="text-align: left;">Descrição Breve</th>
-    <td>Cliente recebe ingresso após conclusão da compra ou através do benefício de aniversário do programa de fidelidade.</td>
+    <td>Comprar Fidelidade</td>
   </tr>
   <tr>
     <th style="text-align: left;">Ator</th>
-    <td>Cliente (Cliente Não Fidelidade ou Cliente Fidelidade)</td>
+    <td>Cliente Não Fidelidade</td>
   </tr>
   <tr>
     <th style="text-align: left; vertical-align: top;">Fluxo Principal</th>
     <td>
       <ul>
-        <li>Cliente logado [FS001]</li>
-        <li>Sistema confirma pagamento aprovado (vindo de Comprar Ingresso)</li>
-        <li>Sistema gera código único do ingresso</li>
-        <li>Sistema registra dados da compra (sessão, assento, cliente, valor)</li>
-        <li>Sistema solicita formato de recebimento</li>
-        <li>Cliente escolhe formato (digital ou físico) [FS002] [FS003]</li>
-        <li>Sistema disponibiliza ingresso no formato escolhido</li>
-        <li>Cliente recebe ingresso</li>
+        <li>Cliente logado acessa a página de fidelidade</li>
+        <li>Sistema exibe os planos disponíveis</li>
+        <li>Cliente seleciona o plano desejado</li>
+        <li>Sistema exibe resumo do plano e solicita dados de pagamento</li>
+        <li>Cliente confirma pagamento</li>
+        <li>Sistema envia dados ao ator Pagamento</li>
+        <li>Pagamento processa transação [FS001]</li>
+        <li>Sistema cria registro de Fidelidade</li>
+        <li>Sistema exibe confirmação de adesão ao programa de fidelidade</li>
       </ul>
     </td>
   </tr>
 </table>
 
-### FS001 — Cliente Fidelidade no mês de aniversário
+---
+
+### FS001 — Pagamento Recusado
 
 <table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
   <tr>
@@ -351,17 +353,17 @@ Welcome to the Projeto-1-Cinema---MODELAGEM-DE-SOFTWARE-ORIENTADO-A-OBJETOS wiki
   </tr>
   <tr>
     <th style="text-align: left;">Descrição Breve</th>
-    <td>Sistema verifica elegibilidade e concede ingresso gratuito de aniversário para cliente fidelidade.</td>
+    <td>Pagamento é recusado pelo ator Pagamento</td>
   </tr>
   <tr>
     <th style="text-align: left; vertical-align: top;">Fluxo Principal</th>
     <td>
       <ul>
-        <li>Sistema verifica que cliente possui fidelidade ativa</li>
-        <li>Sistema verifica que está no mês de aniversário do cliente</li>
-        <li>Sistema verifica que cliente ainda não utilizou benefício do mês</li>
-        <li>Sistema gera ingresso gratuito</li>
-        <li>Sistema registra utilização do benefício mensal</li>
+        <li>Pagamento retorna motivo da recusa ao sistema</li>
+        <li>Sistema notifica o cliente sobre a recusa</li>
+        <li>Sistema oferece as opções: tentar novamente ou escolher outro meio de pagamento</li>
+        <li>Caso o cliente tente novamente, sistema reapresenta o formulário de pagamento</li>
+        <li>Caso o cliente desista, o fluxo de adesão é encerrado</li>
       </ul>
     </td>
   </tr>
