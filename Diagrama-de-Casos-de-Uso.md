@@ -278,12 +278,12 @@ Welcome to the Projeto-1-Cinema---MODELAGEM-DE-SOFTWARE-ORIENTADO-A-OBJETOS wiki
 </table>
 
 ---
-# UC_04 - Comprar Fidelidade
+# UC_03 - Comprar Fidelidade
 
 <table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
   <tr>
     <th style="width: 200px; text-align: left;">Identificação</th>
-    <td>UC_04</td>
+    <td>UC_03</td>
   </tr>
   <tr>
     <th style="text-align: left;">Descrição Breve</th>
@@ -342,12 +342,12 @@ Welcome to the Projeto-1-Cinema---MODELAGEM-DE-SOFTWARE-ORIENTADO-A-OBJETOS wiki
 
 ---
 
-## UC_05 - Gerenciar Salas
+## UC_04 - Gerenciar Salas
 
 <table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
   <tr>
     <th style="width: 200px; text-align: left;">Identificação</th>
-    <td>UC_05</td>
+    <td>UC_04</td>
   </tr>
   <tr>
     <th style="text-align: left;">Descrição Breve</th>
@@ -397,7 +397,7 @@ Welcome to the Projeto-1-Cinema---MODELAGEM-DE-SOFTWARE-ORIENTADO-A-OBJETOS wiki
         <li>Caso seja possível, administrador preenche o nome da sala e uma breve descrição para identificação</li>
         <li>Sistema salva os dados da nova sala</li>
         <li>Sistema inicia o gerenciamento de assentos [FS007]</li>
-        <li>Caso não seja possível, sistema exibe mensagem de erro e retorna para o gerenciamento de salas [UC_05]</li>
+        <li>Caso não seja possível, sistema exibe mensagem de erro e retorna para o gerenciamento de salas [UC_04]</li>
       </ul>
     </td>
   </tr>
@@ -421,7 +421,7 @@ Welcome to the Projeto-1-Cinema---MODELAGEM-DE-SOFTWARE-ORIENTADO-A-OBJETOS wiki
         <li>Sistema exibe a mensagem: "Remover a sala fará com que todas as informações existentes sejam apagadas. Tem certeza?" com as opções "Continuar" e "Cancelar"</li>
         <li>Caso o administrador clique em "Continuar", o sistema remove todos os registros daquela sala (assentos, sessões e histórico) e apaga a sala do banco de dados</li>
         <li>Caso o administrador clique em "Cancelar", a remoção não é iniciada</li>
-        <li>Sistema retorna para o gerenciamento de salas [UC_05]</li>
+        <li>Sistema retorna para o gerenciamento de salas [UC_04]</li>
       </ul>
     </td>
   </tr>
@@ -474,7 +474,7 @@ Welcome to the Projeto-1-Cinema---MODELAGEM-DE-SOFTWARE-ORIENTADO-A-OBJETOS wiki
             <li>Remover assentos [FS010]</li>
           </ul>
         </li>
-        <li>Administrador pode retornar para o gerenciamento de salas [UC_05]</li>
+        <li>Administrador pode retornar para o gerenciamento de salas [UC_04]</li>
       </ul>
     </td>
   </tr>
@@ -556,12 +556,12 @@ Welcome to the Projeto-1-Cinema---MODELAGEM-DE-SOFTWARE-ORIENTADO-A-OBJETOS wiki
 
 ---
 
-## UC_06 - Gerenciar Sessão
+## UC_05 - Gerenciar Sessão
 
 <table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
   <tr>
     <th style="width: 200px; text-align: left;">Identificação</th>
-    <td>UC_06</td>
+    <td>UC_05</td>
   </tr>
   <tr>
     <th style="text-align: left;">Descrição Breve</th>
@@ -617,7 +617,7 @@ Welcome to the Projeto-1-Cinema---MODELAGEM-DE-SOFTWARE-ORIENTADO-A-OBJETOS wiki
         <li>Sistema valida se o horário está dentro do funcionamento do cinema</li>
         <li>Caso haja conflito, sistema exibe mensagem de erro e solicita nova data/horário</li>
         <li>Sistema salva a nova sessão</li>
-        <li>Sistema retorna ao gerenciamento de sessões [UC_06]</li>
+        <li>Sistema retorna ao gerenciamento de sessões [UC_05]</li>
       </ul>
     </td>
   </tr>
@@ -645,7 +645,7 @@ Welcome to the Projeto-1-Cinema---MODELAGEM-DE-SOFTWARE-ORIENTADO-A-OBJETOS wiki
         <li>Sistema valida se as alterações não geram conflito de horário na sala</li>
         <li>Caso haja conflito, sistema exibe mensagem de erro e solicita nova data/horário</li>
         <li>Sistema atualiza os dados da sessão</li>
-        <li>Sistema retorna ao gerenciamento de sessões [UC_06]</li>
+        <li>Sistema retorna ao gerenciamento de sessões [UC_05]</li>
       </ul>
     </td>
   </tr>
@@ -673,7 +673,7 @@ Welcome to the Projeto-1-Cinema---MODELAGEM-DE-SOFTWARE-ORIENTADO-A-OBJETOS wiki
         <li>Sistema solicita confirmação da exclusão com as opções "Confirmar" e "Cancelar"</li>
         <li>Caso o administrador confirme, sistema remove a sessão, notifica os clientes com ingressos adquiridos e realiza o estorno dos pagamentos, se aplicável</li>
         <li>Caso o administrador cancele, a remoção não é iniciada</li>
-        <li>Sistema retorna ao gerenciamento de sessões [UC_06]</li>
+        <li>Sistema retorna ao gerenciamento de sessões [UC_05]</li>
       </ul>
     </td>
   </tr>
@@ -681,12 +681,12 @@ Welcome to the Projeto-1-Cinema---MODELAGEM-DE-SOFTWARE-ORIENTADO-A-OBJETOS wiki
 
 ---
 
-## UC_07 - Cadastrar Filmes
+## UC_06 - Cadastrar Filmes
 
 <table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
   <tr>
     <th style="width: 200px; text-align: left;">Identificação</th>
-    <td>UC_07</td>
+    <td>UC_06</td>
   </tr>
   <tr>
     <th style="text-align: left;">Descrição Breve</th>
@@ -717,4 +717,4 @@ Welcome to the Projeto-1-Cinema---MODELAGEM-DE-SOFTWARE-ORIENTADO-A-OBJETOS wiki
 
 # Casos de Uso — ANCINE
 
-<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;"> <tr> <th style="width: 200px; text-align: left;">Identificação</th> <td>UC_09</td> </tr> <tr> <th style="text-align: left;">Descrição Breve</th> <td>Permite que o sistema gere relatórios de vendas, renda e ingressos de meia-entrada, consolidados por diferentes critérios, e os envie automaticamente para a ANCINE.</td> </tr> <tr> <th style="text-align: left;">Ator</th> <td>ANCINE</td> </tr> <tr> <th style="text-align: left; vertical-align: top;">Fluxo Principal</th> <td> <ul> <li>Sistema aguarda finalizar sessão</li> <li>Sistema busca os dados de vendas e reservas</li> <li>Sistema calcula a quantidade de ingressos vendidos por sessão</li> <li>Sistema calcula a renda obtida por sessão</li> <li>Sistema calcula a quantidade de ingressos de meia-entrada por categoria (estudantes, maiores de 65 anos, professores)</li> <li>Sistema gera o relatório consolidado</li> <li>Sistema envia automaticamente o relatório para a ANCINE</li> </ul> </td> </tr> </table>
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;"> <tr> <th style="width: 200px; text-align: left;">Identificação</th> <td>UC_08</td> </tr> <tr> <th style="text-align: left;">Descrição Breve</th> <td>Permite que o sistema gere relatórios de vendas, renda e ingressos de meia-entrada, consolidados por diferentes critérios, e os envie automaticamente para a ANCINE.</td> </tr> <tr> <th style="text-align: left;">Ator</th> <td>ANCINE</td> </tr> <tr> <th style="text-align: left; vertical-align: top;">Fluxo Principal</th> <td> <ul> <li>Sistema aguarda finalizar sessão</li> <li>Sistema busca os dados de vendas e reservas</li> <li>Sistema calcula a quantidade de ingressos vendidos por sessão</li> <li>Sistema calcula a renda obtida por sessão</li> <li>Sistema calcula a quantidade de ingressos de meia-entrada por categoria (estudantes, maiores de 65 anos, professores)</li> <li>Sistema gera o relatório consolidado</li> <li>Sistema envia automaticamente o relatório para a ANCINE</li> </ul> </td> </tr> </table>
