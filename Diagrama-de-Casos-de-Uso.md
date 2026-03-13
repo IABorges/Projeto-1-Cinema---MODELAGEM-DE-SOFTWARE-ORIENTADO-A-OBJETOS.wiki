@@ -401,6 +401,7 @@ Welcome to the Projeto-1-Cinema---MODELAGEM-DE-SOFTWARE-ORIENTADO-A-OBJETOS wiki
             <li>Adicionar sala [FS004]</li>
             <li>Remover sala [FS005]</li>
             <li>Editar sala [FS006]</li>
+            <li>Gerenciar Assentos [FS007]</li>
           </ul>
         </li>
       </ul>
