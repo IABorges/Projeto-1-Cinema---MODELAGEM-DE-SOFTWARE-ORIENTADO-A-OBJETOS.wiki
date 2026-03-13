@@ -576,6 +576,11 @@ Welcome to the Projeto-1-Cinema---MODELAGEM-DE-SOFTWARE-ORIENTADO-A-OBJETOS wiki
     <td>
       <ul>
         <li>Administrador seleciona a opção "Gerenciar Sessões"</li>
+        <li>Sistema exibe lista de cinemas disponíveis</li>
+        <li>Administrador seleciona um cinema</li>
+        <li>Sistema exibe lista de salas do cinema selecionado</li>
+        <li>Administrador seleciona uma sala</li>
+        <li>Sistema exibe as sessões cadastradas para a sala</li>
         <li>Administrador escolhe uma ação:
           <ul>
             <li>Adicionar sessão [FS011]</li>
@@ -604,17 +609,15 @@ Welcome to the Projeto-1-Cinema---MODELAGEM-DE-SOFTWARE-ORIENTADO-A-OBJETOS wiki
     <th style="text-align: left; vertical-align: top;">Fluxo Principal</th>
     <td>
       <ul>
-        <li>Sistema exibe lista de cinemas disponíveis</li>
-        <li>Administrador seleciona um cinema</li>
-        <li>Sistema exibe lista de salas do cinema selecionado</li>
-        <li>Administrador seleciona uma sala</li>
         <li>Sistema exibe lista de filmes disponíveis no acervo</li>
         <li>Administrador seleciona um filme</li>
-        <li>Administrador insere o horário da sessão</li>
+        <li>Sistema solicita informações da sessão (data, horário, tipo de áudio e legendas)</li>
+        <li>Administrador insere os dados</li>
         <li>Sistema valida se não há conflito de horário na sala</li>
         <li>Sistema valida se o horário está dentro do funcionamento do cinema</li>
         <li>Caso haja conflito, sistema exibe mensagem de erro e solicita nova data/horário</li>
         <li>Sistema salva a nova sessão</li>
+        <li>Sistema retorna ao gerenciamento de sessões [UC_05]</li>
       </ul>
     </td>
   </tr>
@@ -635,11 +638,14 @@ Welcome to the Projeto-1-Cinema---MODELAGEM-DE-SOFTWARE-ORIENTADO-A-OBJETOS wiki
     <th style="text-align: left; vertical-align: top;">Fluxo Principal</th>
     <td>
       <ul>
-        <li>Administrador informa a sessão que deseja alterar</li>
+        <li>Administrador seleciona uma sessão existente</li>
+        <li>Administrador seleciona "Editar Sessão"</li>
+        <li>Sistema exibe os dados atuais da sessão (filme, data, horário, sala, tipo de áudio e legendas)</li>
         <li>Administrador modifica as informações desejadas</li>
         <li>Sistema valida se as alterações não geram conflito de horário na sala</li>
         <li>Caso haja conflito, sistema exibe mensagem de erro e solicita nova data/horário</li>
         <li>Sistema atualiza os dados da sessão</li>
+        <li>Sistema retorna ao gerenciamento de sessões [UC_05]</li>
       </ul>
     </td>
   </tr>
@@ -667,6 +673,7 @@ Welcome to the Projeto-1-Cinema---MODELAGEM-DE-SOFTWARE-ORIENTADO-A-OBJETOS wiki
         <li>Sistema solicita confirmação da exclusão com as opções "Confirmar" e "Cancelar"</li>
         <li>Caso o administrador confirme, sistema remove a sessão, notifica os clientes com ingressos adquiridos e realiza o estorno dos pagamentos, se aplicável</li>
         <li>Caso o administrador cancele, a remoção não é iniciada</li>
+        <li>Sistema retorna ao gerenciamento de sessões [UC_05]</li>
       </ul>
     </td>
   </tr>
