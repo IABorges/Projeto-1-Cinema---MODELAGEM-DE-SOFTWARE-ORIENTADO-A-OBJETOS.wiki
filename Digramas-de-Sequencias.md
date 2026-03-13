@@ -1,3 +1,3 @@
 # Comprar Ingresso
 
-![Diagrama de Sequencia - Compra aprovada svg drawio](https://github.com/user-attachments/assets/0cbd2693-d141-4ecd-9232-d8a3e4511c0e)
+![Diagrama sequencia - compra aprovada svg v2 drawio](https://github.com/user-attachments/assets/ff578cca-56d1-4d84-a24e-7f375a09480a)
