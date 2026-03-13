@@ -22,24 +22,27 @@ Welcome to the Projeto-1-Cinema---MODELAGEM-DE-SOFTWARE-ORIENTADO-A-OBJETOS wiki
   </tr>
   <tr>
     <th style="text-align: left;">Ator</th>
-    <td>Cliente (Cliente Não Fidelidade ou Cliente Fidelidade)</td>
+    <td>Cliente</td>
   </tr>
   <tr>
     <th style="text-align: left; vertical-align: top;">Fluxo Principal</th>
     <td>
       <ul>
-        <li>Cliente seleciona filme, data, horário e sala</li>
+        <li></li>Cliente informa estado, cidade e cinema.
+        <li></li>Sistema retorna salas disponíveis.
+        <li></li>Cliente seleciona sala.
         <li>Sistema exibe mapa de assentos disponíveis</li>
         <li>Cliente seleciona assento(s) desejado(s) [FS001] [FS002]</li>
         <li>Sistema reserva temporariamente o(s) assento(s) (timer de 5 minutos inicia)</li>
         <li>Cliente informa tipo de ingresso (Inteira ou Meia-entrada) [FS003]</li>
-        <li>Sistema calcula valor total [FS004]</li>
-        <li>Cliente confirma compra</li>
+        <li>Sistema gera Pedido</li>
+        <li>Sistema calcula valor total e exibe ao cliente [FS004]</li>
         <li>Sistema solicita dados de pagamento</li>
+        <li>Cliente confirma compra</li>
         <li>Sistema envia dados para ator Pagamento</li>
         <li>Pagamento processa transação [FS005]</li>
-        <li>Sistema confirma pagamento</li>
-        <li>Sistema finaliza reserva do(s) assento(s)</li>
+        <li>Sistema confirma pagamento e altera status do pedido</li>
+        <li>Sistema exibe compra confirmada</li>
       </ul>
     </td>
   </tr>
@@ -60,9 +63,9 @@ Welcome to the Projeto-1-Cinema---MODELAGEM-DE-SOFTWARE-ORIENTADO-A-OBJETOS wiki
     <th style="text-align: left; vertical-align: top;">Fluxo Principal</th>
     <td>
       <ul>
-        <li>Sistema verifica se cliente possui fidelidade</li>
         <li>Sistema verifica se compra está sendo feita com 2 dias de antecedência</li>
-        <li>Sistema libera assentos privilegiados para seleção, se disponíveis</li>
+        <li>Sistema verifica se cliente possui fidelidade</li>
+        <li>Sistema libera assentos privilegiados para seleção, se privilegiado é valido</li>
       </ul>
     </td>
   </tr>
@@ -83,7 +86,7 @@ Welcome to the Projeto-1-Cinema---MODELAGEM-DE-SOFTWARE-ORIENTADO-A-OBJETOS wiki
     <th style="text-align: left; vertical-align: top;">Fluxo Principal</th>
     <td>
       <ul>
-        <li>Sistema aguarda 5 minutos</li>
+        <li>Sistema monitora o timer de 5 minutos</li>
         <li>Sistema verifica se compra foi feita; caso não tenha sido feita, ele segue</li>
         <li>Sistema cancela reserva temporária</li>
         <li>Sistema libera assento(s) para outros clientes</li>
@@ -269,40 +272,6 @@ Welcome to the Projeto-1-Cinema---MODELAGEM-DE-SOFTWARE-ORIENTADO-A-OBJETOS wiki
         <li>Sistema registra necessidade de impressão</li>
         <li>Sistema disponibiliza ingresso para retirada no cinema</li>
         <li>Cliente retira ingresso físico no balcão</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
----
-
-## UC_03 - Consultar Sessão
-
-<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
-  <tr>
-    <th style="width: 200px; text-align: left;">Identificação</th>
-    <td>UC_03</td>
-  </tr>
-  <tr>
-    <th style="text-align: left;">Descrição Breve</th>
-    <td>Cliente consulta filmes em cartaz e sessões disponíveis em diferentes salas e locais (cinemas) da rede.</td>
-  </tr>
-  <tr>
-    <th style="text-align: left;">Ator</th>
-    <td>Cliente (Cliente Não Fidelidade ou Cliente Fidelidade)</td>
-  </tr>
-  <tr>
-    <th style="text-align: left; vertical-align: top;">Fluxo Principal</th>
-    <td>
-      <ul>
-        <li>Cliente seleciona estado (região)</li>
-        <li>Cliente seleciona cidade</li>
-        <li>Cliente seleciona cinema</li>
-        <li>Sistema exibe lista de filmes em cartaz</li>
-        <li>Cliente seleciona filme desejado</li>
-        <li>Sistema exibe sessões disponíveis para o filme no local selecionado</li>
-        <li>Sistema exibe informações da sessão (horário, sala, tipo de áudio, legendas)</li>
-        <li>Sistema redireciona para caso de uso "Comprar Ingresso"</li>
       </ul>
     </td>
   </tr>
