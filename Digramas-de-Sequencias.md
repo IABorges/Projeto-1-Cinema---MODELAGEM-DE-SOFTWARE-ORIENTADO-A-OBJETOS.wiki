@@ -1,3 +1,3 @@
 # Comprar Ingresso
 
-<img width="2030" height="1546" alt="Diagrama De Sequencia - Comprar Ingressos drawio" src="https://github.com/user-attachments/assets/f76bf932-5a03-4ce9-8e5d-ff05dcaebb7e" />
+![Diagrama de Sequencia - Compra aprovada svg drawio](https://github.com/user-attachments/assets/0cbd2693-d141-4ecd-9232-d8a3e4511c0e)
