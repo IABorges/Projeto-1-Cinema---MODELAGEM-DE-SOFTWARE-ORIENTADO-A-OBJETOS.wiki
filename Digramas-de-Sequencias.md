@@ -1,6 +1,6 @@
 # UC_01 - Comprar Ingresso
 
-![Diagrama sequencia - compra aprovada svg v2 drawio](https://github.com/user-attachments/assets/ff578cca-56d1-4d84-a24e-7f375a09480a)
+<img width="1888" height="1547" alt="Diagrama sem nome drawio (4)" src="https://github.com/user-attachments/assets/c35f913e-7db7-4360-ac6c-8e30020cff7f" />
 
 # UC_02 - Receber Ingresso
 
