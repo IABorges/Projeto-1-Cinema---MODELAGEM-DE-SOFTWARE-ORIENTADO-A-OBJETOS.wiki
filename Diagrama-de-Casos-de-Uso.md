@@ -328,9 +328,9 @@ Welcome to the Projeto-1-Cinema---MODELAGEM-DE-SOFTWARE-ORIENTADO-A-OBJETOS wiki
     <th style="text-align: left; vertical-align: top;">Fluxo Principal</th>
     <td>
       <ul>
-        <li>Pagamento retorna motivo da recusa ao sistema</li>
+        <li>Pagamento retorna recusa ao sistema</li>
         <li>Sistema notifica o cliente sobre a recusa</li>
-        <li>Sistema oferece as opções: tentar novamente ou escolher outro meio de pagamento</li>
+        <li>Sistema oferece as opções: tentar novamente</li>
         <li>Caso o cliente tente novamente, sistema reapresenta o formulário de pagamento</li>
         <li>Caso o cliente desista, o fluxo de adesão é encerrado</li>
       </ul>
