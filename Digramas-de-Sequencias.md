@@ -4,7 +4,7 @@
 
 # UC_02 - Receber Ingresso
 
-<img width="1250" height="619" alt="Diagrama sem nome drawio (1)" src="https://github.com/user-attachments/assets/95281240-24e2-4970-99e6-a2b1d3b1856e" />
+<img width="1250" height="618" alt="Diagrama sem nome drawio (6)" src="https://github.com/user-attachments/assets/5eafca35-bfd3-4f8f-883d-d89ad4782d12" />
 
 # UC_03 - Comprar Fidelidade
 
