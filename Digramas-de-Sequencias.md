@@ -2,6 +2,14 @@
 
 ![Diagrama sequencia - compra aprovada svg v2 drawio](https://github.com/user-attachments/assets/ff578cca-56d1-4d84-a24e-7f375a09480a)
 
+# UC_02 - Receber Ingresso
+
+<img width="1250" height="619" alt="Diagrama sem nome drawio (1)" src="https://github.com/user-attachments/assets/95281240-24e2-4970-99e6-a2b1d3b1856e" />
+
+# UC_03 - Comprar Fidelidade
+
+<img width="1474" height="935" alt="Diagrama sem nome drawio (2)" src="https://github.com/user-attachments/assets/e5bc88b3-d15d-4b52-af7a-e1752b69d65b" /> 
+
 # UC_04 - Gerenciar Sala 
 ![uc04certo drawio](https://github.com/user-attachments/assets/a916fbe5-f329-4e30-a77f-2de3cfa43339)
 
