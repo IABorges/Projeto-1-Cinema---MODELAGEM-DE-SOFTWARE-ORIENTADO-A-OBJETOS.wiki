@@ -196,7 +196,6 @@ Welcome to the Projeto-1-Cinema---MODELAGEM-DE-SOFTWARE-ORIENTADO-A-OBJETOS wiki
         <li>Cliente logado [FS001]</li>
         <li>Sistema confirma pagamento aprovado (vindo de Comprar Ingresso)</li>
         <li>Sistema gera código único do ingresso</li>
-        <li>Sistema registra dados da compra (sessão, assento, cliente, valor)</li>
         <li>Sistema solicita formato de recebimento</li>
         <li>Cliente escolhe formato (digital ou físico) [FS002] [FS003]</li>
         <li>Sistema disponibiliza ingresso no formato escolhido</li>
