@@ -3,7 +3,7 @@
 <img width="929" height="225" alt="DIAGRAMA DE ESTADOS - MOD ORI A OBJ-Sessao drawio" src="https://github.com/user-attachments/assets/59d4b29e-18fd-4ac8-9a56-1aa06580a2b1" />
 <img width="1109" height="401" alt="DIAGRAMA DE ESTADOS - MOD ORI A OBJ-ReservaTemporaria drawio" src="https://github.com/user-attachments/assets/4bdd76ab-8be9-4e0d-81d3-3e72065603a0" />
 <img width="1351" height="559" alt="DIAGRAMA DE ESTADOS - MOD ORI A OBJ-Assento drawio" src="https://github.com/user-attachments/assets/76f999c2-96b2-42ea-bcde-e139ad5f1396" />
-<img width="2061" height="1029" alt="DIAGRAMA DE ESTADOS - MOD ORI A OBJ-Cliente drawio" src="https://github.com/user-attachments/assets/fc7e313d-6bd2-4518-bc41-08585e070a48" />
+<img width="1021" height="789" alt="cliente" src="https://github.com/user-attachments/assets/768fe9b4-81be-4d9f-836f-146e4fb46cd0" />
 <img width="1727" height="449" alt="DIAGRAMA DE ESTADOS - MOD ORI A OBJ-Relatorio drawio" src="https://github.com/user-attachments/assets/879ba496-5ecd-420c-a0c0-09ae59f9f8fa" />
 <img width="1019" height="391" alt="DIAGRAMA DE ESTADOS - MOD ORI A OBJ-Filme drawio" src="https://github.com/user-attachments/assets/017ebfec-f3d4-4f22-af33-b59dda717428" />
 <img width="991" height="627" alt="DIAGRAMA DE ESTADOS - MOD ORI A OBJ-Sala drawio" src="https://github.com/user-attachments/assets/216552a2-7c9c-4957-98a5-4f4fbdf0362e" />
