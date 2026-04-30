@@ -1,4 +1,4 @@
-<img width="1119" height="467" alt="DIAGRAMA DE ESTADOS - MOD ORI A OBJ-Pagamento drawio" src="https://github.com/user-attachments/assets/6ca20fcd-1572-4552-a568-07c4f81f3638" />
+<img width="1119" height="459" alt="DIAGRAMA DE ESTADOS - MOD ORI A OBJ-Pagamento drawio" src="https://github.com/user-attachments/assets/3c9d3895-8da2-49ae-b8ac-019a68ad46cd" />
 <img width="1452" height="519" alt="DIAGRAMA DE ESTADOS - MOD ORI A OBJ-Pedido drawio" src="https://github.com/user-attachments/assets/a2cea9dc-a378-4cc2-a2b6-e58235cf2b90" />
 <img width="929" height="225" alt="DIAGRAMA DE ESTADOS - MOD ORI A OBJ-Sessao drawio" src="https://github.com/user-attachments/assets/59d4b29e-18fd-4ac8-9a56-1aa06580a2b1" />
 <img width="1109" height="401" alt="DIAGRAMA DE ESTADOS - MOD ORI A OBJ-ReservaTemporaria drawio" src="https://github.com/user-attachments/assets/4bdd76ab-8be9-4e0d-81d3-3e72065603a0" />
