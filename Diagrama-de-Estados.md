@@ -8,3 +8,7 @@
 <img width="1019" height="391" alt="DIAGRAMA DE ESTADOS - MOD ORI A OBJ-Filme drawio" src="https://github.com/user-attachments/assets/017ebfec-f3d4-4f22-af33-b59dda717428" />
 <img width="991" height="627" alt="DIAGRAMA DE ESTADOS - MOD ORI A OBJ-Sala drawio" src="https://github.com/user-attachments/assets/216552a2-7c9c-4957-98a5-4f4fbdf0362e" />
 <img width="971" height="669" alt="DIAGRAMA DE ESTADOS - MOD ORI A OBJ-Fidelidade drawio" src="https://github.com/user-attachments/assets/79b1eab1-b78c-4bf8-8854-081d9c042133" />
+
+
+<img width="1329" height="423" alt="DIAGRAMA DE ESTADOS - MOD ORI A OBJ-Ingresso drawio" src="https://github.com/user-attachments/assets/0d240791-bcce-4302-ad42-1e21adb9490f" />
+
