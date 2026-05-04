@@ -4,9 +4,9 @@
 
 <img width="804" height="1411" alt="Diagrama d Atividade-UC03-Comprar-Fidelidade drawio" src="https://github.com/user-attachments/assets/521f5f4b-162d-4bd5-aeaf-40a814fddee9" />
 
-<img width="799" height="2101" alt="Diagrama d Atividade-UC04-Gerenciar-Salas drawio" src="https://github.com/user-attachments/assets/1d936656-fdbf-4eeb-9859-f47b495f89bf" />
+<img width="799" height="1951" alt="Diagrama d Atividade-UC04-Gerenciar-Salas drawio" src="https://github.com/user-attachments/assets/acb36089-b969-47c5-b06b-f2e78ef98fc5" />
 
-<img width="826" height="1845" alt="Diagrama d Atividade-UC05-Gerenciar-Sessao drawio" src="https://github.com/user-attachments/assets/3ff5bea4-e6da-4104-84c5-4f7b6d2c52b1" />
+<img width="826" height="1751" alt="Diagrama d Atividade-UC05-Gerenciar-Sessao drawio (1)" src="https://github.com/user-attachments/assets/98e9108d-752a-4380-a82b-436efe70e786" />
 
 <img width="697" height="1206" alt="Diagrama d Atividade-UC06-Cadastrar-Filmes drawio" src="https://github.com/user-attachments/assets/f1b27ad4-e88e-484d-ad0e-6a2a373151b6" />
 
